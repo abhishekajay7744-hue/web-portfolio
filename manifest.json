@@ -1,0 +1,15 @@
+{
+  "name": "Sana S Nazeer Portfolio",
+  "short_name": "SanaPortfolio",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2E86C1",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
